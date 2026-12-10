@@ -1,0 +1,10 @@
+
+.PHONY: Sinstall run
+
+# Install project dependencies
+install:
+	python -m pip install -r requirements.txt
+
+# Run the streaming pipeline using the pre-trained model
+run:
+	python streamline-pipeline/pipeline.py
