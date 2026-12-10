@@ -42,8 +42,8 @@ def predict(df, loaded_model, feature_columns, threshold):
     # Create prediction output
     df_predicted = pd.DataFrame({
         "session_id": df["session_id"].values,
-        "predicted_label": predicted_labels,
-        "predicted_probability": probabilities
+        "predicted_probability": probabilities,
+        "predicted_label": predicted_labels
     })
 
     return df_predicted
