@@ -1,12 +1,11 @@
 # GeoComply Assignment - Machine Learning Intern 
----
 
 # 1. Introduction
 In a production environment, user sessions arrive continuously as a stream, and each session needs to be scored for potential risk. Therefore, training a machine learning model is only the first step; the solution also needs a pipeline to process incoming sessions and generate risk scores.
 
 This project uses two datasets:
     - `sessions_train.csv`: Labeled session data used for feature engineering, model training, and evaluation.
-- `stream_sessions.csv`: Unlabeled session data used to simulate incoming sessions in a streaming environment.
+    - `stream_sessions.csv`: Unlabeled session data used to simulate incoming sessions in a streaming environment.
 
 ## 1.1 Objective
 Build a machine learning model that identifies suspicious sessions and a pipeline that replays the incoming data, loads the trained model, and generates a risk score for each session. The pipeline must also handle malformed records without stopping the entire process.
