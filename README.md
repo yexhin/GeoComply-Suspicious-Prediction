@@ -1,6 +1,6 @@
 # GeoComply Assignment - Machine Learning Intern 
 
-![thumbnail](images/home-thumbnail.png)
+![thumbnail](./images/home-thumbail.png)
 
 # 1. Introduction
 In a production environment, user sessions arrive continuously as a stream, and each session needs to be scored for potential risk. Therefore, training a machine learning model is only the first step; the solution also needs a pipeline to process incoming sessions and generate risk scores.
